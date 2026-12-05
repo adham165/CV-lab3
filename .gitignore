@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+
+# Datasets and generated results
+Assignment3/data/
+Assignment3/results/
+Assignment3/results_*/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
