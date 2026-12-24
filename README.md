@@ -24,7 +24,7 @@ The simple way to match compares brightness, and it breaks when one camera is da
 
 ## Run it
 
-The driving clips come from the course and are not in this repo. With them in `Assignment3/data`:
+The driving clips come from the course and are in `Assignment3.zip`. Copy only its `data` folder into `Assignment3`, because the rest is the blank starter code and would overwrite ours. Then:
 
 ```bash
 cd Assignment3
